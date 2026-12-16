@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <title>Mythological Constellations — Interactive Star Discovery</title>
+  <link rel="stylesheet" href="constellations_styles.css">
+</head>
+
+<body>
+  <canvas id="sky" aria-label="Interactive projection of six mythological constellations"></canvas>
+  
+  <aside id="story" aria-live="polite">
+    <div class="eyebrow" id="storyEyebrow">The night sky</div>
+    <h2 id="storyName">Searching the stars</h2>
+    <p id="storyText">Move the four stars to discover a constellation hidden in the sky.</p>
+    <div class="rule"></div>
+    <div class="status" id="matchStatus">Awaiting alignment</div>
+  </aside>
+
+  <section id="panel">
+    <h1>MYTHOLOGICAL CONSTELLATIONS</h1>
+    <p class="help">Four fixed-X stars, each with a moving Y position (0–100). Find one of six patterns to reveal its mythology. The presets are artistic interpretations, not exact star-chart coordinates.</p>
+    <label for="preset" class="small">Jump to a constellation (simulation)</label>
+    <select id="preset"></select>
+    <div id="sliders"></div>
+    
+    <div class="group">
+      <button id="random">Randomize (R)</button><button id="nearest">Find closest (G)</button>
+      <button id="audio">Start ambience (A)</button><button id="full">Fullscreen (F)</button>
+      <button id="connect">Connect Arduino</button><button id="calibrate" disabled>Calibrate (10s)</button>
+      <button id="hide">Hide controls (H)</button><button id="pause">Pause motion</button>
+    </div>
+
+    <div id="debug">
+      <div id="connection">Mode: simulation</div>
+      <div id="values">Sliders: 35, 35, 35, 35</div>
+      <div id="calibration">Calibration: not connected</div>
+      <div id="packets">Packets received: 0</div>
+      <div id="serialLog"></div>
+    </div>
+
+    <div class="small">Keys: F fullscreen · H controls · A audio · R random · 1–6 load preset. In Arduino mode, sliders come from the board. Close Arduino IDE Serial Monitor before connecting.</div>
+  </section>
+
+  <div id="hud">FPS: —</div>
+
+  <script src="constellations_script.js"></script>
+</body>
+</html>
