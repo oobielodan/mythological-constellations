@@ -15,7 +15,7 @@
 
   const TAU = Math.PI * 2;
   const STAR_X = [0.105, 0.368333, 0.631667, 0.895];
-  const TOP_Y = 0.13;
+  const TOP_Y = 0.3288;
   const BOTTOM_Y = 0.793;
   const DESIGN_ASPECT = 16 / 9;
 
