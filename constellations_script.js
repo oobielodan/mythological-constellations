@@ -208,7 +208,7 @@
   let paused = false;
   let lockedSince = null;
   let completedIndex = -1; // Prevent rediscovery until sliders move away.
-  const RETURN_TO_SEARCH_DELAY = 10; // Seconds after final artwork fade completes.
+  const RETURN_TO_SEARCH_DELAY = 5; // Seconds after final artwork fade completes.
 
   // Shared timeline for every cultural interpretation pair, in seconds.
   const TIMING = Object.freeze({
