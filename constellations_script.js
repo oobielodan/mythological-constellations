@@ -290,8 +290,8 @@
   bearArtwork.src = "images/the-great-bear.png";
   fisherArtwork.src = "images/fisher.png";
 
-  const orionFit = { x: 0, y: 0, width: 1, height: 1, rotation: 0 };
-  const slenderFit = { x: 0, y: 0, width: 1, height: 1, rotation: 0 };
+  const orionFit = { x: 0.11, y: -0.14, width: 0.775, height: 1.005, rotation: -24 };
+  const slenderFit = { x: -0.185, y: 0.29, width: 0.795, height: 0.889, rotation: -38.5 };
   const scorpiusFit = { x: 0, y: 0, width: 1, height: 1, rotation: 0 };
   const nanaboujouFit = { x: 0, y: 0, width: 1, height: 1, rotation: 0 };
   const bearFit = { x: 0.03, y: 0.055, width: 0.889, height: 0.775, rotation: 0 };
