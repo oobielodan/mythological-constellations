@@ -311,7 +311,7 @@
   fisherArtwork.src = "images/fisher.png";
 
   const leoFit = { x: 0, y: 0, width: 1, height: 1, rotation: 0 };
-  const pantherFit = { x: 0.295, y: 0.55, width: 0.64, height: 0.6, rotation: 2 };
+  const pantherFit = { x: 0.295, y: 0.075, width: 0.655, height: 0.6, rotation: 2 };
   const orionFit = { x: 0.11, y: -0.14, width: 0.775, height: 1.005, rotation: -24 };
   const slenderFit = { x: -0.185, y: 0.29, width: 0.795, height: 0.889, rotation: -38.5 };
   const scorpiusFit = { x: 0, y: 0, width: 1, height: 1, rotation: 0 };
