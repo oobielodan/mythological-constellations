@@ -287,7 +287,7 @@
     return state;
   }
   const leoArtwork = loadArtwork("leo.png");
-  const pantherArtwork = loadArtwork("great-panther.png");
+  const pantherArtwork = loadArtwork("panther.png");
   const orionArtwork = loadArtwork("orion.png");
   const slenderArtwork = loadArtwork("first-slim-one.png");
   const scorpiusArtwork = loadArtwork("scropius.png");
