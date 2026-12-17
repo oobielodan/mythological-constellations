@@ -268,8 +268,8 @@
   const pantherFit = { x: 0.295, y: 0.075, width: 0.655, height: 0.6, rotation: 2 };
   const orionFit = { x: 0.11, y: -0.14, width: 0.775, height: 1.005, rotation: -24 };
   const slenderFit = { x: -0.185, y: 0.29, width: 0.795, height: 0.889, rotation: -38.5 };
-  const scorpiusFit = { x: 0, y: 0, width: 1, height: 1, rotation: 0 };
-  const nanaboujouFit = { x: 0, y: 0, width: 1, height: 1, rotation: 0 };
+  const scorpiusFit = { x: 0, y: -0.035, width: 0.895, height: 0.825, rotation: 0 };
+  const nanaboujouFit = { x: 0.13, y: 0, width: 0.82, height: 0.805, rotation: 0 };
   const bearFit = { x: 0.03, y: 0.055, width: 0.889, height: 0.775, rotation: 0 };
   const fisherFit = { x: -0.01, y: 0.01, width: 0.97, height: 0.85, rotation: 0 };
 
