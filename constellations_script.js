@@ -747,7 +747,7 @@
     duckAttack: 0.09,
     duckHold: 1.25,
     duckRelease: 1.5,
-    strokeVolume: 0.6, // MP3 swoosh loudness (try 0.3 to 1.0).
+    strokeVolume: 0.3, // MP3 swoosh loudness (try 0.3 to 1.0).
     discoveryVolume: 0.075,
   });
 
