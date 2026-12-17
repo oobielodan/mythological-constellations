@@ -854,7 +854,7 @@
     drawIllustration(leoArtwork.image,leoArtwork.ready,leoFit,alpha*(artworkCalibration?1:leoAlpha));
     drawIllustration(pantherArtwork.image,pantherArtwork.ready,pantherFit,alpha*(artworkCalibration?1:pantherAlpha));
     drawOverlayStars(alpha*(artworkCalibration?1:Math.max(leoAlpha,pantherAlpha)));
-    drawTracedLines(leoSegments,alpha*leoVisibility,leoProgress,"#f5ca97",projectLeoPoint);
+    drawTracedLines(leoSegments,alpha*leoVisibility,leoProgress,"#b5a5ff",projectLeoPoint);
     drawSvgStars(LEO_STARS,alpha*leoVisibility,"#d5edff",projectLeoPoint);
     drawTracedLines(pantherSegments,alpha*pantherVisibility,pantherProgress,"#8fdfff",projectLeoPoint);
     drawSvgStars(GREAT_PANTHER_STARS,alpha*pantherVisibility,"#d5edff",projectLeoPoint);
