@@ -294,7 +294,7 @@
       first: { segments: scorpiusSegments, stars: SCORPIUS_STARS, artwork: scorpiusArtwork, fit: scorpiusFit },
       second: { segments: nanaboujouSegments, stars: NANABOUJOU_STARS, artwork: nanaboujouArtwork, fit: nanaboujouFit },
       projector: (p) => projectPairedPoint(p, SCORPIUS_ANCHORS),
-      secondStory: ["Another sky interpretation", "Nanaboujou", "These stars can also be traced as Nanaboujou, shown here with a bow."],
+      secondStory: ["Ojibwe (Anishinaabe) sky tradition", "Nanaboujou", "In Ojibwe sky traditions, Nanaboujou is a powerful spirit, trickster, and cultural hero. His constellation appears in the summer sky, depicting him aiming a bow and arrow toward the Great Underwater Panther."],
       combinedStory: ["One sky, different stories", "Scorpius & Nanaboujou", "The same stars can be connected into different figures, including Scorpius and Nanaboujou."],
     },
     "Ursa Major": {
